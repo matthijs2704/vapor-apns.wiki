@@ -1,4 +1,3 @@
-# 🔧 Getting started
 It's really easy to get started with the VaporAPNS library! First you need to import the library, by adding this to the top of your Swift file:
 ```swift
 import VaporAPNS
