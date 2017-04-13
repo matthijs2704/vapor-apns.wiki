@@ -1,4 +1,3 @@
-# 🚀 VaporAPNS Installation
 The installation of VaporAPNS is really easy! Just add the following line to your `Package.swift` dependencies list:
 ```swift
 .Package(url:"https://github.com/matthijs2704/vapor-apns.git", majorVersion: 1, minor: 2)
